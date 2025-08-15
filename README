@@ -1,0 +1,30 @@
+# README.md
+# Evidencia poistencov
+
+Tento projekt slúži na evidenciu poistencov.
+
+## Spustenie
+
+1. Uisti sa, že máš nainštalovaný Python 3.13.
+2. Spusti aplikáciu príkazom:
+
+```sh
+python aplikacia.py
+```
+
+## Funkcionalita
+
+- Pridanie nového poistenca
+- Zobrazenie všetkých poistencov
+- Vyhľadanie poistenca podľa mena a priezviska
+- Ukončenie aplikácie
+
+## Štruktúra projektu
+
+- `aplikacia.py` – hlavný vstup do aplikácie
+- `evidencia.py` – evidencia poistencov
+- `poistenec.py` – definícia
+
+## Autor
+
+- Viktor Hoštacky (viktor.hostacky@gmail.com)
